@@ -15,6 +15,7 @@ skills won't wander to other countries.
 | `/jobfinder:profile <files>` | Ingest your resume/CV/other docs (PDF, DOCX, MD, TXT) into a structured profile that grounds everything else. |
 | `/jobfinder:search <query>` | Search Australian jobs and rank them 0–100 against your profile. |
 | `/jobfinder:tailor <job-id>` | Draft a cover letter + resume tweaks for a specific listing (no fabrication). |
+| `/jobfinder:apply <job-id>` | Apply the hybrid way: an email application drafted into your Gmail (resume attached) when the ad takes email, or a ready-to-submit pack (link + clipboard cover letter + prepared answers) for form-only jobs. You always press the final Send/Submit. |
 | `/jobfinder:track <...>` | Save jobs and move them through saved → applied → interviewing → offer. |
 | `/jobfinder:alerts <...>` | Save recurring searches; a run shows only newly-posted matches. |
 

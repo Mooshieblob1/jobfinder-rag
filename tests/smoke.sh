@@ -42,6 +42,17 @@ printf '# Jane Dev\nSenior Platform Engineer, 8 yrs. Kubernetes, Go, AWS. Sydney
 uv run "$SCRIPTS/ingest.py" "$DOC" | grep -q "Kubernetes" \
   && pass "extracts text from a document" || fail "ingest"
 
+# --- Offline: apply channel detection + email scan ------------------------
+echo "[2b] apply channel routing (offline)"
+uv run "$SCRIPTS/apply.py" prep test:1 | grep -q '"channel": "form"' \
+  && pass "no-email listing routes to the form channel" || fail "apply prep (form)"
+printf 'To apply, email your CV to careers@acme.example.net today.\n' \
+  | uv run "$SCRIPTS/apply.py" scan | grep -q 'careers@acme.example.net' \
+  && pass "scan finds a genuine application email" || fail "apply scan (found)"
+printf 'Questions? noreply@adzuna.com or info via our seek.com.au page.\n' \
+  | uv run "$SCRIPTS/apply.py" scan | grep -q '"emails": \[\]' \
+  && pass "scan filters no-reply / job-board noise" || fail "apply scan (noise)"
+
 # --- Live: everything below needs Adzuna credentials ----------------------
 if [[ -z "${ADZUNA_APP_ID:-}" || -z "${ADZUNA_APP_KEY:-}" ]]; then
   echo
