@@ -1,0 +1,15 @@
+{
+  "name": "mooshieblob",
+  "description": "Mooshieblob1's Claude Code plugins.",
+  "owner": {
+    "name": "Mooshieblob1",
+    "url": "https://github.com/Mooshieblob1"
+  },
+  "plugins": [
+    {
+      "name": "jobfinder",
+      "source": "./",
+      "description": "Ground Claude with your resume/CV and search Australian job listings (Adzuna + Workforce Australia), rank matches, tailor applications, and track your pipeline. Geolocked to Australia."
+    }
+  ]
+}

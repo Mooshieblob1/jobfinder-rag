@@ -1,0 +1,18 @@
+{
+  "name": "jobfinder",
+  "version": "0.1.0",
+  "description": "Ground Claude with your resume/CV and search Australian job listings (Adzuna + Workforce Australia), rank matches, tailor applications, and track your pipeline. Geolocked to Australia.",
+  "author": {
+    "name": "Mooshieblob1"
+  },
+  "homepage": "https://github.com/Mooshieblob1/jobfinder-rag",
+  "keywords": [
+    "jobs",
+    "australia",
+    "resume",
+    "cv",
+    "adzuna",
+    "job-search",
+    "career"
+  ]
+}

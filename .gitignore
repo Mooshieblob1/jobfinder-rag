@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.uv/
+uv.lock
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Defensive: never commit secrets or local runtime data.
+# (Real config + keys live in ~/.jobfinder/, outside the repo — these are belt-and-braces.)
+*.local.json
+*secret*
+*.key
+config.json
+.jobfinder/
